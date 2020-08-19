@@ -1,1 +1,1 @@
-# Describtion of the mobile robot network
+# Description of the mobile robot network
