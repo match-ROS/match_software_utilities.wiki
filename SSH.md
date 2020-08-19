@@ -1,7 +1,7 @@
 # How to use ssh
 ## SSH basic use
  If you want to use ssh you just have to use the following command:
-`ssh $username@$hostname`
+`ssh ${USERNAME}@${HOSTADRESS}`
 If you want to access the user "myuser" at the ip-adress 192.168.1.1 for example it looks like:
 `ssh $myuser@$192.168.1.1 `
 Afterwards you have to authorize by password.
@@ -10,8 +10,12 @@ Since the ip adress is a very unintuitive way to access a pc in network (you hav
 > 192.168.1.1 gateway <br/>
 > 192.168.12.20 computer <br/> 
 > 192.1668.12.50 robot <br/>
+
 With these hostnames you can simplify the above ssh command to:
-ssh $myuser@gateway
+ssh `myuser@gateway` and authorize by password.
+
+## I don't want to insert password!
+Since it's uncomfortable to insert password each time a ssh connection is established you can authorizes by special keys. The key is generated on the accessing system by: `ssh-keygen -t rsa` and afterwards forwarded to the accessed system by `ssh-copy-id -i ~/.ssh/id_rsa.pub ${HOSTNAME}`. For our purposes paraphrase and savefile should be stick to default values by hitting the enter button.
 
 
 
