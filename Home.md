@@ -1,2 +1,2 @@
 # Short descriptions for important tools
-https://github.com/matchRos/Utilities/wiki/_Sidebar
+This wiki contains short descriptions for important tools for working with mobile robots.
