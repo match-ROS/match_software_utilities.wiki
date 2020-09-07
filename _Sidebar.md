@@ -1,6 +1,7 @@
 * [Home](https://github.com/matchRos/Utilities/wiki/Home)
 * [Hardware](https://github.com/matchRos/Utilities/wiki/Hardware)
   * [Start](https://github.com/matchRos/Utilities/wiki/Hardware_Start)
+  * [Troubleshooting](https://github.com/matchRos/Utilities/wiki/HardwareTroubleshooting)
 * [Simulations](https://github.com/matchRos/Utilities/wiki/Simulations)
   * [Start](https://github.com/matchRos/Utilities/wiki/Simulations_Start)
 * [Network](https://github.com/matchRos/Utilities/wiki/Network)
