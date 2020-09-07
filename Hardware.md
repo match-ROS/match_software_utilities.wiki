@@ -1,0 +1,2 @@
+# How to work with the hardware
+The mobile robot plattform at match are the MiR100 and the MiR200 palttforms. Both are [differential wheeled plattforms](https://en.wikipedia.org/wiki/Differential_wheeled_robot)
