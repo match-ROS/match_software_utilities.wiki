@@ -4,6 +4,9 @@ Since the timing is a important thing while using ros or any other distributed a
 
 ## How to setuop
 While the ntp package can be easily istalled by apt, the configuration is litte more unintuitive. First you have to open the /etc/ntp.conf file and specifiy the service you want to sync against. An example file is given within this repo. For makeing this changes comming into scope you have to use the following commands:<br>
-```sudo service ntp stop```: Makes sure the service is stopped for the initialization
-```sudo ntpd -gq```: Get the time from the time server specified within the config file
-```sudo service ntp start```: Enables the service again for staying synchronized to the server
+    sudo service ntp stop: 
+Makes sure the service is stopped for the initialization
+    sudo ntpd -gq: 
+Get the time from the time server specified within the config file
+    sudo service ntp start: 
+Enables the service again for staying synchronized to the server
