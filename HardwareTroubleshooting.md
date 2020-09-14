@@ -7,5 +7,6 @@ Load the time from device to the robot causing timing problems:
 ![Date_Time](https://github.com/matchRos/Utilities/blob/master/images/DateTimeMiranda.png)
 
 ## Ros is complaining about largely different times
+This could be caused by switching from a windows to a ubuntu partition and vice versa. Sometimes this change of systems causes large time differences wich are not synchronized fast enought by the ntp service. 
 ### Possible solution
 Do the procedure given in the setup of [Timing](https://github.com/matchRos/Utilities/wiki/NTP)
