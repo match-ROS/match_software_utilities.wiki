@@ -10,4 +10,4 @@
 * [Network](https://github.com/matchRos/Utilities/wiki/Network)
   * [SSH](https://github.com/matchRos/Utilities/wiki/SSH)
   * [Timing](https://github.com/matchRos/Utilities/wiki/NTP)
-  * [Issue](https://github.com/matchRos/Utilities/wiki/NetworkTroubleshooting)
+  * [Troubleshooting](https://github.com/matchRos/Utilities/wiki/NetworkTroubleshooting)
