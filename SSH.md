@@ -15,7 +15,15 @@ With these hostnames you can simplify the above ssh command to:
 ssh `myuser@gateway` and authorize by password.
 
 ## I don't want to insert password!
-Since it's uncomfortable to insert password each time a ssh connection is established you can authorizes by special keys. The key is generated on the accessing system by: `ssh-keygen -t rsa` and afterwards forwarded to the accessed system by `ssh-copy-id -i ~/.ssh/id_rsa.pub ${HOSTNAME}`. For our purposes settings should be stick to default/empty values by hitting the enter button for each request.
+Since it's uncomfortable to insert password each time a ssh connection is established you can authorizes by special keys. The key is generated on the accessing system by: 
+```
+ssh-keygen -t rsa
+```
+and afterwards forwarded to the accessed system by:
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub ${HOSTNAME}
+```
+For our purposes settings should be stick to default/empty values by hitting the enter button for each request.
 
 
 
