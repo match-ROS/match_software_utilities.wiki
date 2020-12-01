@@ -10,5 +10,5 @@ Remove the old versions of the keys by (remove hostname and ip_adress):
 ```
 ssh-keygen -R $hostname
 ssh-keygen -R $ip_adress
-´´´
+```
 
