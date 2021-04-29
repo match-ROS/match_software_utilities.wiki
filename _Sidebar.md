@@ -10,4 +10,5 @@
 * [Network](https://github.com/matchRos/Utilities/wiki/Network)
   * [SSH](https://github.com/matchRos/Utilities/wiki/SSH)
   * [Timing](https://github.com/matchRos/Utilities/wiki/NTP)
+  * [Select Network Adapter](https://github.com/matchRos/Utilities/wiki/Select-Startup-Network-Adapter)
   * [Troubleshooting](https://github.com/matchRos/Utilities/wiki/NetworkTroubleshooting)
