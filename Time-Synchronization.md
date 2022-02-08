@@ -7,7 +7,7 @@ Perform the following tasks on the Ubuntu-PC inside the MiR.
 4. Check again if the software and hardware clock are synchronized by opening the web interface of the MiR. See step 2 for more information. If the time in the web interface matches the software and hardware clock of the Ubuntu-PC inside the MiR, the time was synchronized successfully. 
 
 
-[//]: # (## Time synchronization due ntp servers
+<!---## Time synchronization due ntp servers
 Since the timing is a important thing while using ros or any other distributed automation concept such things like time synchonization servers exit. One is a ntp base time sinchronizing server. For our purpose the rosmaster is the ntp server for each device in the ros network. Therfore any device is getting its time by the rosmaster and therfore the dezentral clocks are synchronized.
 
 ## How to setup
@@ -23,4 +23,5 @@ sudo ntpd -gq
 Enables the service again for staying synchronized to the server
 ```  
 sudo service ntp start
-```)
+```
+--->
